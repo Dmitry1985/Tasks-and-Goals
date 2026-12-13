@@ -144,7 +144,7 @@ failure by Users to achieve their goals or complete planned tasks.
 
 8.2. The Privacy Policy is available at:
 
-[INSERT PRIVACY POLICY URL]
+https://github.com/Dmitry1985/Tasks-and-Goals/blob/main/Privacy%20policy%20en.md
 
 8.3. The User confirms that they have read the Privacy Policy.
 
