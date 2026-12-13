@@ -174,7 +174,7 @@ https://yandex.ru/legal/confidential/
 
 9. Contact Information
 
-Developer: Dmitry Vladimirovich Dremin
+Developer: Dmitry Dremin
 
 Email: dvdremin@gmail.com
 
